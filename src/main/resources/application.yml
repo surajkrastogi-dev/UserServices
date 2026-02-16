@@ -7,8 +7,8 @@ spring:
 # Database Connection 
   datasource:
     url: jdbc:mysql://mysql-1ac4844e-suraj19rastogi-febd.e.aivencloud.com:21956/ecommercedb
-    username: 
-    password: 
+    username: avnadmin
+    password: AVNS_ZYXlR98IJmnhaUy3E3Y
     driver-class-name: com.mysql.cj.jdbc.Driver
     
   jpa:
